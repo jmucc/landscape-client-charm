@@ -45,7 +45,7 @@ class ClientCharmError(Exception):
 
 def log_error(text, event=None):
     if text:  # Sometimes the subprocess output is empty
-        logger.critical(text)
+        logger.critical(text + "hnfoseorgioesrgiesoshgosenguregoerifbvgujvnfdksbvjdfksvbdkbvfjdskbfdjksvbfkjfdkjvbjkdsfvfndbkfdbsjkd")
     if event:
         event.log(text)
         event.fail()
